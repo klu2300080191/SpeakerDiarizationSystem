@@ -1,0 +1,4 @@
+[
+    {"speaker": "Target", "start": 0.0, "end": 2.0, "text": "Hello there!", "confidence": 0.95},
+    {"speaker": "Speaker_B", "start": 2.1, "end": 4.0, "text": "Hi!", "confidence": 0.92}
+]
